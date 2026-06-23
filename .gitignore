@@ -1,0 +1,28 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Streamlit local settings
+.streamlit/secrets.toml
+
+# Large external artifacts hosted outside GitHub
+calibrated_RF_model.pkl
+reg3.pickle
+mapie.pickle
+shap.pickle
+artifacts/
+models/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.bak
