@@ -8,8 +8,7 @@ To ensure reproducibility and accessibility, the complete application source cod
 
 | File | Purpose |
 | --- | --- |
-| `prediction_app.py` | Streamlit application with Cal Poly branding and full app interface. |
-| `blank_prediction_app.py` | Streamlit application variant with reduced branding. |
+| `salary_prediction_app.py` | Streamlit application interface. |
 | `RandomForest_Model.ipynb` | Model development notebook used to train and export the prediction artifacts. |
 | `df_v5.csv` | Sample/model input data used by the app. |
 | `requirements.txt` | Python package requirements for `pip` installation. |
@@ -25,7 +24,7 @@ The application requires four trained model/explainer files that are not stored 
 - `mapie.pickle`
 - `shap.pickle`
 
-Download these files from the public OneDrive folder listed in [EXTERNAL_ARTIFACTS.md](EXTERNAL_ARTIFACTS.md), then place them in the repository root beside `prediction_app.py`.
+Download these files from the public OneDrive folder listed in [EXTERNAL_ARTIFACTS.md](EXTERNAL_ARTIFACTS.md), then place them in the repository root beside `salary_prediction_app.py`.
 
 ## Installation
 
@@ -57,21 +56,14 @@ On Windows, activate the virtual environment with:
 After installing dependencies and downloading the external artifacts, run:
 
 ```bash
-streamlit run prediction_app.py
-```
-
-To run the reduced-branding variant:
-
-```bash
-streamlit run blank_prediction_app.py
+streamlit run salary_prediction_app.py
 ```
 
 The app expects this structure:
 
 ```text
 .
-|-- prediction_app.py
-|-- blank_prediction_app.py
+|-- salary_prediction_app.py
 |-- df_v5.csv
 |-- calibrated_RF_model.pkl
 |-- reg3.pickle

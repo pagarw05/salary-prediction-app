@@ -26,7 +26,7 @@ Use this checklist before submitting the GitHub and OneDrive links with the jour
 - [ ] Install dependencies using `conda env create -f environment.yml` or `pip install -r requirements.txt`.
 - [ ] Download the four external artifacts from OneDrive.
 - [ ] Place the artifacts in the repository root.
-- [ ] Run `streamlit run prediction_app.py`.
+- [ ] Run `streamlit run salary_prediction_app.py`.
 - [ ] Confirm the app opens and returns a prediction.
 
 ## Suggested Journal Text

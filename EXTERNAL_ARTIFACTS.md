@@ -25,7 +25,7 @@ After downloading, place all four files in the repository root:
 
 ```text
 .
-|-- prediction_app.py
+|-- salary_prediction_app.py
 |-- df_v5.csv
 |-- calibrated_RF_model.pkl
 |-- reg3.pickle

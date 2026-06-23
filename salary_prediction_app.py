@@ -775,4 +775,4 @@ if submit_button:
 
 
 
-# blank_prediction_app.py
+# salary_prediction_app.py
